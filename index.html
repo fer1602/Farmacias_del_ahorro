@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía de Marketing Digital: Farmacias del Ahorro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #0077B6, #00B4D8);
+        }
+    </style>
+</head>
+<body class="bg-gray-50" style="background-color: #CAF0F8;">
+    
+    <main class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-shadow" style="color: #03045E;">Farmacias del Ahorro</h1>
+            <p class="text-xl md:text-2xl font-semibold mt-2" style="color: #0077B6;">Más que una Farmacia, un Ecosistema de Salud</p>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-12 text-center">
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <p class="text-5xl font-extrabold" style="color: #0077B6;">$50,000M</p>
+                <p class="text-lg font-semibold mt-2" style="color: #03045E;">Facturación proyectada para 2024</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <p class="text-5xl font-extrabold" style="color: #0077B6;">+100%</p>
+                <p class="text-lg font-semibold mt-2" style="color: #03045E;">Crecimiento en ventas digitales</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <p class="text-5xl font-extrabold" style="color: #0077B6;">≈1</p>
+                <p class="text-lg font-semibold mt-2" style="color: #03045E;">Nueva sucursal por día hábil</p>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-6" style="color: #03045E;">Conociendo a Nuestro Cliente: Ana Sánchez</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="border-l-4 p-4 rounded-r-lg" style="border-color: #0077B6; background-color: #CAF0F8;">
+                    <h3 class="font-bold text-lg" style="color: #03045E;">Perfil</h3>
+                    <p class="text-sm" style="color: #0077B6;">35 años, Casada, 2 hijos, Asistente Administrativa.</p>
+                </div>
+                <div class="border-l-4 p-4 rounded-r-lg" style="border-color: #00B4D8; background-color: #CAF0F8;">
+                    <h3 class="font-bold text-lg" style="color: #03045E;">Metas</h3>
+                    <p class="text-sm" style="color: #0077B6;">Mantener a su familia sana, encontrar atención médica asequible y ahorrar tiempo.</p>
+                </div>
+                <div class="border-l-4 p-4 rounded-r-lg" style="border-color: #90E0EF; background-color: #CAF0F8;">
+                    <h3 class="font-bold text-lg" style="color: #03045E;">Puntos de Dolor</h3>
+                    <p class="text-sm" style="color: #0077B6;">Falta de tiempo, alto costo de consultas y medicamentos, dificultad para encontrar médicos de confianza.</p>
+                </div>
+                 <div class="border-l-4 p-4 rounded-r-lg" style="border-color: #0077B6; background-color: #CAF0F8;">
+                    <h3 class="font-bold text-lg" style="color: #03045E;">Medios</h3>
+                    <p class="text-sm" style="color: #0077B6;">Usa su smartphone, redes sociales y busca información de salud en línea.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-4" style="color: #03045E;">La Estrategia Ganadora: Un Ecosistema Integral</h2>
+                <p class="text-center mb-6 text-gray-600">Farmacias del Ahorro ha evolucionado más allá de la venta de medicamentos, creando un ecosistema centrado en el bienestar del cliente. Su propuesta de valor se compone de varios pilares estratégicos que funcionan en conjunto para atraer y fidelizar a clientes como Ana.</p>
+                <div class="chart-container">
+                    <canvas id="ecosystemChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-4" style="color: #03045E;">Análisis de Competencia</h2>
+                 <p class="text-center mb-6 text-gray-600">Frente a competidores directos e indirectos, Farmacias del Ahorro destaca por su equilibrio entre servicios de salud, presencia digital y una oferta de productos variada, consolidando una ventaja competitiva única en el mercado mexicano.</p>
+                <div class="chart-container">
+                    <canvas id="competitorChart"></canvas>
+                </div>
+            </div>
+        </section>
+        
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8" style="color: #03045E;">El Viaje del Cliente con Farmacias del Ahorro</h2>
+            <div class="flex flex-col md:flex-row justify-between text-center gap-4">
+                <div class="flex-1 flex flex-col items-center">
+                    <div class="rounded-full brand-gradient w-20 h-20 flex items-center justify-center text-white text-3xl font-bold">1</div>
+                    <h3 class="font-bold text-lg mt-4 mb-2" style="color: #03045E;">Descubrimiento</h3>
+                    <p class="text-sm text-gray-600 px-2">Ana busca soluciones a un problema de salud en Google o redes sociales y encuentra contenido útil de la marca.</p>
+                </div>
+                <div class="hidden md:block self-center mt-[-3rem] text-4xl" style="color:#90E0EF;">→</div>
+                <div class="flex-1 flex flex-col items-center">
+                     <div class="rounded-full brand-gradient w-20 h-20 flex items-center justify-center text-white text-3xl font-bold">2</div>
+                    <h3 class="font-bold text-lg mt-4 mb-2" style="color: #03045E;">Consideración</h3>
+                    <p class="text-sm text-gray-600 px-2">Descubre la orientación médica gratuita y la conveniencia de una sucursal cercana. Compara con otras opciones.</p>
+                </div>
+                 <div class="hidden md:block self-center mt-[-3rem] text-4xl" style="color:#90E0EF;">→</div>
+                <div class="flex-1 flex flex-col items-center">
+                     <div class="rounded-full brand-gradient w-20 h-20 flex items-center justify-center text-white text-3xl font-bold">3</div>
+                    <h3 class="font-bold text-lg mt-4 mb-2" style="color: #03045E;">Compra</h3>
+                    <p class="text-sm text-gray-600 px-2">Asiste a la consulta, recibe una receta y compra los medicamentos en la misma farmacia o a través de la app.</p>
+                </div>
+                 <div class="hidden md:block self-center mt-[-3rem] text-4xl" style="color:#90E0EF;">→</div>
+                <div class="flex-1 flex flex-col items-center">
+                     <div class="rounded-full brand-gradient w-20 h-20 flex items-center justify-center text-white text-3xl font-bold">4</div>
+                    <h3 class="font-bold text-lg mt-4 mb-2" style="color: #03045E;">Retención</h3>
+                    <p class="text-sm text-gray-600 px-2">Se inscribe al Monedero del Ahorro y recibe promociones personalizadas, volviéndose una cliente recurrente.</p>
+                </div>
+                 <div class="hidden md:block self-center mt-[-3rem] text-4xl" style="color:#90E0EF;">→</div>
+                <div class="flex-1 flex flex-col items-center">
+                    <div class="rounded-full brand-gradient w-20 h-20 flex items-center justify-center text-white text-3xl font-bold">5</div>
+                    <h3 class="font-bold text-lg mt-4 mb-2" style="color: #03045E;">Defensa</h3>
+                    <p class="text-sm text-gray-600 px-2">Satisfecha con el servicio, recomienda la farmacia a familiares y amigos, y deja una reseña positiva en línea.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-center mb-8" style="color: #03045E;">El Embudo de Conversión Digital</h2>
+            <div class="flex flex-col items-center">
+                <div class="w-full max-w-lg">
+                    <div class="p-4 text-center rounded-t-lg" style="background-color: #0077B6;">
+                        <h3 class="font-bold text-xl text-white">Atracción (TOFU)</h3>
+                        <p class="text-sm text-white opacity-90">Marketing de Contenidos y SEM</p>
+                    </div>
+                    <div class="w-0 h-0 border-l-[40px] border-l-transparent border-r-[40px] border-r-transparent mx-auto" style="border-top: 40px solid #0077B6;"></div>
+                </div>
+                <div class="w-full max-w-md">
+                    <div class="p-4 text-center" style="background-color: #00B4D8;">
+                        <h3 class="font-bold text-xl text-white">Interacción (MOFU)</h3>
+                        <p class="text-sm text-white opacity-90">Email Marketing y Retargeting</p>
+                    </div>
+                     <div class="w-0 h-0 border-l-[30px] border-l-transparent border-r-[30px] border-r-transparent mx-auto" style="border-top: 30px solid #00B4D8;"></div>
+                </div>
+                <div class="w-full max-w-sm">
+                    <div class="p-4 text-center" style="background-color: #90E0EF;">
+                        <h3 class="font-bold text-xl" style="color: #03045E;">Conversión (BOFU)</h3>
+                        <p class="text-sm" style="color: #0077B6;">Ofertas y Checkout Optimizado</p>
+                    </div>
+                    <div class="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent mx-auto" style="border-top: 20px solid #90E0EF;"></div>
+                </div>
+                <div class="w-full max-w-xs">
+                    <div class="p-4 text-center rounded-b-lg" style="background-color: #CAF0F8;">
+                        <h3 class="font-bold text-xl" style="color: #03045E;">Fidelización</h3>
+                        <p class="text-sm" style="color: #0077B6;">Programa de Lealtad y Comunicación</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="text-center p-6 mt-8">
+        <p class="font-bold text-2xl" style="color: #03045E;">Te Queremos Bien</p>
+    </footer>
+
+    <script>
+        const processLabel = (label) => {
+            if (label.length > 16) {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + word).length > 16) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                }
+                lines.push(currentLine.trim());
+                return lines;
+            }
+            return label;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const chartColors = {
+            primary: '#0077B6',
+            secondary: '#00B4D8',
+            accent: '#90E0EF',
+            light: '#CAF0F8',
+            dark: '#03045E',
+        };
+
+        const ecosystemCtx = document.getElementById('ecosystemChart').getContext('2d');
+        new Chart(ecosystemCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Venta de Medicamentos', 'Orientación Médica Gratuita', 'Canales Digitales', 'Programa de Lealtad'],
+                datasets: [{
+                    label: 'Componentes del Ecosistema',
+                    data: [40, 25, 20, 15],
+                    backgroundColor: [chartColors.primary, chartColors.secondary, chartColors.accent, chartColors.light],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const competitorCtx = document.getElementById('competitorChart').getContext('2d');
+        const competitorLabels = ['Farmacias Guadalajara', 'Farmacias Similares', 'Farmacias Benavides', 'Walmart/Soriana'].map(processLabel);
+        
+        new Chart(competitorCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Precio', 'Conveniencia', 'Servicios', 'Digital', 'Variedad'],
+                datasets: [
+                {
+                    label: 'Farmacias del Ahorro',
+                    data: [4, 4, 5, 5, 4],
+                    fill: true,
+                    backgroundColor: 'rgba(0, 119, 182, 0.2)',
+                    borderColor: 'rgb(0, 119, 182)',
+                    pointBackgroundColor: 'rgb(0, 119, 182)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgb(0, 119, 182)'
+                },
+                {
+                    label: 'Competencia (Promedio)',
+                    data: [3.75, 4, 2.75, 3, 4],
+                    fill: true,
+                    backgroundColor: 'rgba(144, 224, 239, 0.2)',
+                    borderColor: 'rgb(144, 224, 239)',
+                    pointBackgroundColor: 'rgb(144, 224, 239)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgb(144, 224, 239)'
+                }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: {
+                            display: true
+                        },
+                        suggestedMin: 0,
+                        suggestedMax: 5,
+                        pointLabels: {
+                            font: {
+                                size: 12
+                            }
+                        },
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                },
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    },
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
